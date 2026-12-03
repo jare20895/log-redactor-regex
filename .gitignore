@@ -1,0 +1,3 @@
+# The repository root ignores *.log; these files are the committed example input and golden output.
+!examples/app.log
+!examples/app.redacted.log

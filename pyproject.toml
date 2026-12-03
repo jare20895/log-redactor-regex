@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-redactor-regex"
+version = "0.1.0"
+description = "Redact personal data and secrets from log lines: emails, phone numbers, Luhn-checked card numbers, IPv4 addresses, and bearer tokens, with counts per rule."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Justin Are" }]
+requires-python = ">=3.11"
+keywords = ["logs", "redaction", "pii", "privacy", "observability", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/jare20895/log-redactor-regex"
+Issues = "https://github.com/jare20895/log-redactor-regex/issues"
+
+[project.scripts]
+"log-redactor-regex" = "log_redactor_regex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
