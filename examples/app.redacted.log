@@ -1,0 +1,7 @@
+2026-10-23T10:00:01Z INFO login ok user=[EMAIL] from [IP]
+2026-10-23T10:00:02Z INFO card charged number=[CARD] amount=12.50
+2026-10-23T10:00:03Z WARN card rejected number=4111 1111 1111 1112
+2026-10-23T10:00:04Z INFO call back [PHONE] about order [PHONE]
+2026-10-23T10:00:05Z DEBUG Authorization: Bearer [TOKEN]
+2026-10-23T10:00:06Z ERROR upstream [IP] timed out, request id 20261023
+2026-10-23T10:00:07Z INFO api_key=[TOKEN]
